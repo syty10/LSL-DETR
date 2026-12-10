@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Environments & IDEs
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Data, weights, and training outputs
+/data/
+/weights/
+/runs/
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

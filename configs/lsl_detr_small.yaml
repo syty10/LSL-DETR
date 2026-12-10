@@ -1,0 +1,6 @@
+_base_: base.yaml
+experiment_name: lsl_detr_small
+
+model:
+  backbone_name: convnext_small.dinov3_lvd1689m
+  pretrained_path: null
