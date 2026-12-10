@@ -47,9 +47,11 @@ Python >= 3.10 and CUDA-enabled PyTorch (>= 2.1.0) are recommended:
 pip install -r requirements.txt
 ```
 
-## Dataset Format
+## Dataset
 
-Organize your dataset under `data/` (or pass a custom path via `--override data.root=...`):
+The dataset used in this study is publicly available on Zenodo: [https://zenodo.org/records/20781465](https://zenodo.org/records/20781465).
+
+After downloading, organize the dataset under `data/` (or pass a custom path via `--override data.root=...`):
 
 ```text
 data/
